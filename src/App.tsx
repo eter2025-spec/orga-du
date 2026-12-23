@@ -81,7 +81,7 @@ function Home({ index, choose }: { index: number; choose: (index: number) => voi
               <button onClick={() => setDemo(true)} className={`${outline} px-2 text-[clamp(14px,1.85vw,32px)] text-[#132469] md:h-[clamp(45px,4.46vw,76px)] md:w-[21.5vw] md:max-w-[370px]`}><span className="grid aspect-square w-[clamp(23px,2.35vw,40px)] place-items-center rounded-full bg-ice"><Pic id="808db648dd934052" className="w-3/4" /></span>شاهد العرض التوضيحي</button>
             </div>
           </div>
-          <Pic id={slide.image} alt="لوحة تحكم أورقا للمحاسبة والأعمال" className="aspect-[662/631] w-full rounded-[clamp(10px,1.15vw,20px)] object-cover" />
+          <img src="/assets/sales.png" alt="لوحة تحكم أورقا للمحاسبة والأعمال" className="aspect-[662/631] w-full rounded-[clamp(10px,1.15vw,20px)] object-contain" />
         </div>
         <div className="mt-[clamp(10px,2.05vw,36px)]">{dots}</div>
         <div className="mx-auto mt-[clamp(10px,1.2vw,20px)] mb-6 grid w-[94%] grid-cols-3 rounded-[clamp(10px,1.1vw,19px)] border border-edge py-[clamp(6px,.8vw,14px)] md:ms-[8.5%] md:me-auto md:w-[78.7%] md:grid-cols-[1.12fr_.8fr_1.29fr_1.12fr_.8fr_.78fr]">
@@ -91,7 +91,7 @@ function Home({ index, choose }: { index: number; choose: (index: number) => voi
           </div>)}
         </div>
       </> : <div key={index} className={`relative isolate overflow-hidden rounded-t-lg motion-safe:animate-[slide-in_.8s_ease-out] md:min-h-[55vw] ${index === 1 ? 'bg-white text-black' : index === 4 ? 'bg-[#091e31] text-[#ffe0ae]' : index === 5 ? 'bg-[#c3a46e] text-[#251812]' : 'bg-ink text-white'}`}>
-        <Pic id={slide.image} alt={slide.title} className={index === 1 ? 'w-full object-contain md:absolute md:inset-y-0 md:left-0 md:h-full md:w-[50%]' : 'w-full object-cover md:absolute md:inset-0 md:-z-10 md:h-full'} />
+        <img src={slide.image} alt={slide.title} className={index === 1 ? 'w-full object-contain md:absolute md:inset-y-0 md:left-0 md:h-full md:w-[50%]' : 'w-full object-cover md:absolute md:inset-0 md:-z-10 md:h-full'} />
         <div className={`flex flex-col gap-4 p-5 md:min-h-[48vw] md:w-[59%] md:gap-[2vw] md:px-[2.2vw] md:pt-[5.4vw] ${index === 1 ? 'md:w-[50%] md:pt-[12vw]' : ''} ${index === 5 ? 'md:w-[34%] md:bg-[#f7dfab]/65' : ''}`}>
           {slide.eyebrow && <p className="flex items-center gap-2 text-[clamp(14px,1.7vw,29px)]">{slide.eyebrowIcon && <Pic id={slide.eyebrowIcon} className="w-7" />}{slide.eyebrow}</p>}
           <h1 className="text-[clamp(27px,3.55vw,62px)] leading-tight">{slide.title}</h1>
@@ -99,7 +99,7 @@ function Home({ index, choose }: { index: number; choose: (index: number) => voi
           <ul className="mt-3 flex flex-wrap gap-3 md:mt-auto">{slide.features?.map((feature, n) => <li key={feature} className="flex flex-col items-center gap-2 border-current/40 px-2 text-center text-[clamp(14px,1.3vw,23px)] not-last:border-e"><Pic id={slide.icons[n]} className="h-7 w-8 object-contain" />{feature}</li>)}</ul>
           <div className="mt-2 flex flex-wrap gap-3 md:mt-auto">
             <a href="#login" style={{ backgroundColor: slide.color }} className={`inline-flex min-h-11 items-center gap-2 rounded-full px-5 ${index === 1 || index === 5 ? 'text-black' : 'text-white'}`}>{slide.scrub ? 'اكتشف المنظومة مجانا' : 'ابدأ الأن'}{!slide.scrub && <Pic id="9af91f70df381668" className="w-6" />}</a>
-            <button onClick={() => setDemo(true)} className="inline-flex min-h-11 items-center gap-2 rounded-full border border-current px-5">{!slide.scrub && <Pic id="54ac5560fe937e78" className="w-5" />}{slide.scrub ? 'استعرض النظام الحي' : 'معرفة المزيد'}</button>
+            <button onClick={() => setDemo(true)} className="whitespace-nowrap inline-flex min-h-11 items-center gap-2 rounded-full border border-current px-5">{!slide.scrub && <Pic id="54ac5560fe937e78" className="w-5" />}{slide.scrub ? 'استعرض النظام الحي' : 'معرفة المزيد'}</button>
             {slide.scrub && <a href="#services" className="inline-flex min-h-11 items-center rounded-full border border-current px-4">اكتشف المميزات</a>}
           </div>
         </div>
