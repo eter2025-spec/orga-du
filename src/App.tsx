@@ -76,9 +76,14 @@ function Home({ index, choose }: { index: number; choose: (index: number) => voi
             <h1 dir="rtl" className="mt-[clamp(14px,2.3vw,40px)] text-[clamp(30px,3.75vw,64px)] leading-tight">ORGA لحلول الأعمال</h1>
             <p className="mt-[clamp(10px,1.95vw,35px)] text-[clamp(15px,1.99vw,34px)] leading-tight">نطلق لنظام المحاسبة والمستودعات أون لاين رسميًا في <bdi className="font-medium-face font-medium text-orca">2026</bdi></p>
             <p className="mt-[.45vw] text-[clamp(15px,1.85vw,32px)] leading-[1.27] text-[#9095a8]">نركز على ابتكار برامج مميزة ومتكاملة تناسب أنشطتكم التجارية الفريدة. نؤمن بتطوير برامج سهلة الاستخدام وعملية، تضمن انتقالًا سلسًا وتجربة استخدام مميزة لفريقكم.</p>
-            <div className="mt-[clamp(15px,2.4vw,43px)] flex flex-wrap gap-3 md:gap-[4.15vw]">
-              <a href="#login" className={`${navy} px-2 text-[clamp(14px,1.85vw,32px)] md:h-[clamp(45px,4.46vw,76px)] md:w-[21.5vw] md:max-w-[370px]`}>أبدا تجربتك المجانية <Pic id="37e91390fa33ee62.svg" className="w-[clamp(15px,1.45vw,24px)]" /></a>
-              <button onClick={() => setDemo(true)} className= {`${outline} whitespace-nowrap shrink-0 w-fit px-5 py-2.5 text-[clamp(13px,1.25vw,17px)]`}>شاهد العرض التوضيحي</button>
+            <div className="mt-[clamp(15px,2.4vw,43px)] flex flex-wrap sm:flex-nowrap items-center gap-3 md:gap-[2.5vw]">
+              <a href="#login" className={`${navy} whitespace-nowrap shrink-0 flex items-center justify-center gap-2 px-6 py-3 text-[clamp(14px,1.5vw,24px)] md:h-[clamp(48px,4.46vw,72px)]`}>
+                أبدأ تجربتك المجانية
+                <Pic id="37e91390fa33ee62.svg" className="w-[clamp(15px,1.45vw,24px)]" />
+              </a>
+              <button onClick={() => setDemo(true)} className={`${outline} whitespace-nowrap shrink-0 flex items-center justify-center px-6 py-3 text-[clamp(14px,1.5vw,24px)] md:h-[clamp(48px,4.46vw,72px)]`}>
+                شاهد العرض التوضيحي
+              </button>
             </div>
           <img src="/sales.png" alt="لوحة تحكم أورقا للمحاسبة والأعمال" className="aspect-[662/631] w-full rounded-[clamp(10px,1.15vw,20px)] object-contain" />
         </div>
