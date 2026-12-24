@@ -99,16 +99,16 @@ function Home({ index, choose }: { index: number; choose: (index: number) => voi
         <Pic id={slide.image} className="absolute inset-0 -z-10 h-full w-full object-cover" />
         <div className="relative mx-auto min-h-[780px] max-w-[1800px] px-4 py-5 md:min-h-0 md:h-full md:px-[4vw] md:py-[2vw]">
           <div className="flex flex-col items-start gap-2 md:absolute md:left-[2.5%] md:top-[4%] md:w-fit md:max-w-[50%]">
-            <ul className="flex flex-wrap justify-start gap-1.5 md:flex-nowrap">
-              {slide.features?.map((feature, n) => <li key={feature} className="flex min-h-7 items-center gap-1 whitespace-nowrap rounded-full bg-[#d6c8db]/90 px-1.5 text-[clamp(10px,.8vw,13px)] font-bold text-[#251a25] shadow-sm">
-                <Pic id={slide.icons[n]} className="h-4 w-4 shrink-0 object-contain" />
+            <ul className="flex flex-wrap justify-start gap-2 md:flex-nowrap">
+              {slide.features?.map((feature, n) => <li key={feature} className="flex items-center gap-1 whitespace-nowrap text-[clamp(9px,.7vw,11px)] font-medium text-[#102157]">
+                <Pic id={slide.icons[n]} className="h-3.5 w-3.5 shrink-0 object-contain" />
                 {feature}
               </li>)}
             </ul>
-            <div className="flex flex-wrap gap-1.5 md:flex-nowrap">
-              <a href="#login" className="inline-flex min-h-7 items-center justify-center gap-1 whitespace-nowrap rounded-md bg-[#c9b7ce]/95 px-1.5 text-[clamp(10px,.8vw,13px)] font-bold text-[#211625] hover:bg-[#ded1e2]">اكتشف المنظومة مجانًا <span aria-hidden="true">⌕</span></a>
-              <button onClick={() => setDemo(true)} className="inline-flex min-h-7 items-center justify-center gap-1 whitespace-nowrap rounded-md bg-[#c9b7ce]/95 px-1.5 text-[clamp(10px,.8vw,13px)] font-bold text-[#211625] hover:bg-[#ded1e2]">استعرض النظام الحي <span aria-hidden="true">⊕</span></button>
-              <a href="#services" className="inline-flex min-h-7 items-center justify-center gap-1 whitespace-nowrap rounded-md bg-[#c9b7ce]/95 px-1.5 text-[clamp(10px,.8vw,13px)] font-bold text-[#211625] hover:bg-[#ded1e2]">اكتشف المميزات <span aria-hidden="true">↗</span></a>
+            <div className="mt-2 flex flex-wrap gap-1.5 md:flex-nowrap">
+              <a href="#login" className="inline-flex min-h-8 items-center justify-center gap-1 whitespace-nowrap rounded-[15px] bg-[#c3a9ce] px-2 text-[clamp(9px,.65vw,11px)] font-bold text-[#102157] hover:bg-[#d1bddb]">اكتشف المنظومة مجانًا <span aria-hidden="true">⌕</span></a>
+              <button onClick={() => setDemo(true)} className="inline-flex min-h-8 items-center justify-center gap-1 whitespace-nowrap rounded-[15px] bg-[#c3a9ce] px-2 text-[clamp(9px,.65vw,11px)] font-bold text-[#102157] hover:bg-[#d1bddb]">استعرض النظام الحي <span aria-hidden="true">⊕</span></button>
+              <a href="#services" className="inline-flex min-h-8 items-center justify-center gap-1 whitespace-nowrap rounded-[15px] bg-[#c3a9ce] px-2 text-[clamp(9px,.65vw,11px)] font-bold text-[#102157] hover:bg-[#d1bddb]">اكتشف المميزات <span aria-hidden="true">↗</span></a>
             </div>
           </div>
           <div className="mt-6 flex flex-col gap-5 md:contents">
