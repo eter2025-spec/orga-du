@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react'
 
-const asset = (id: string) => `/${id.includes('.') ? id : `${id}.png`}`
+const asset = (id: string) => `${import.meta.env.BASE_URL}${id.includes('.') ? id : `${id}.png`}`
 const logo = '8df2dac21e001a29'
 const navy = 'inline-flex min-h-11 items-center justify-center gap-2 rounded-[10px] bg-ink px-4 text-white hover:bg-[#203778]'
 const outline = 'inline-flex min-h-11 items-center justify-center gap-2 rounded-[10px] border border-edge px-4 hover:bg-ice'
@@ -31,7 +31,7 @@ function Header({ current, reset }: { current: string; reset: () => void }) {
 }
 
 const homeSlides = [
-  { title: 'ORGA لحلول الأعمال', image: 'c070e46f1d74ce2a' },
+  { title: 'ORGA لحلول الأعمال', image: 'sales.png' },
   { title: 'أتمتة الحوالات بنظام سحابي متكامل', image: 'f9b1e2ce47c1b52d', eyebrow: 'متوافق مع FATF و معايير مكافحة غسل الأموال AML', copy: 'منصتك السحابية الشاملة لإدارة العمليات النقدية، تتبّع الخزائن الحية، وضمان الامتثال التام. حلول ذكية مرنة تربط فروعك وتمنح عملاءك تجربة مالية موثوقة وسريعة.', features: ['+100 عملة', 'شبكة فروع مركزية', 'KYC مدمج'], icons: ['4142988b0fd2214e','4142988b0fd2214e','4142988b0fd2214e'], color: '#bde6af', scrub: true },
   { title: 'نظام orga للعيادات والمستشفيات والمراكز الطبية', image: 'd9442d5b24fb66e3', copy: 'من العيادة التخصصية إلى المستشفى الكامل: المرضى والمواعيد والملف، المختبر والصيدلية، التنويم والطوارئ والعمليات- في منظومة واحدة.', features: ['إدارة المواعيد','دعم التأمين الطبي','تقارير تفصيلية'], icons: ['91f41a4376bc6f57','3239466534ba4de0','1b51532dacc7d821'], color: '#00674f' },
   { title: 'نظام متكامل لشركات المقاولات', image: '9d67accf107be8cf', eyebrow: 'منصة متخصصة لإدارة المشاريع والمقاولات', eyebrowIcon: '1da3d1ffa317907f', copy: 'من العقد إلى التسليم: مشاريع، عقود، مناقصات، مستخلصات، تكاليف، جودة، سلامة، ومشتريات - مع لوحة تنفيذية، تقارير PDF، وصلاحيات متدرجة.', features: ['خبرة هندسية متقدمة','جودة في التنفيذ','شراكة طويلة الأمد'], icons: ['ea358d9e5f166b60','a883f838a46dba03','9937f4c99b150bbd'], color: '#885638' },
@@ -86,7 +86,7 @@ function Home({ index, choose }: { index: number; choose: (index: number) => voi
               </button>
             </div>
           </div>
-          <img src="/sales.png" alt="لوحة تحكم أورقا للمحاسبة والأعمال" className="aspect-[662/631] w-full rounded-[clamp(10px,1.15vw,20px)] object-contain" />
+          <img src={asset('sales.png')} alt="لوحة تحكم أورقا للمحاسبة والأعمال" className="aspect-[662/631] w-full rounded-[clamp(10px,1.15vw,20px)] object-contain" />
         </div>
         <div className="mt-[clamp(10px,2.05vw,36px)]">{dots}</div>
         <div className="mx-auto mt-[clamp(10px,1.2vw,20px)] mb-6 grid w-[94%] grid-cols-3 rounded-[clamp(10px,1.1vw,19px)] border border-edge py-[clamp(6px,.8vw,14px)] md:ms-[8.5%] md:me-auto md:w-[78.7%] md:grid-cols-[1.12fr_.8fr_1.29fr_1.12fr_.8fr_.78fr]">
