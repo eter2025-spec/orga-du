@@ -95,7 +95,7 @@ function Home({ index, choose }: { index: number; choose: (index: number) => voi
             <span className="text-[clamp(12px,1.4vw,24px)] leading-[1.55] text-[#9095a8]">{label}</span>
           </div>)}
         </div>
-      </> : <div key={index} className={`relative isolate overflow-hidden rounded-t-lg motion-safe:animate-[slide-in_.8s_ease-out] md:min-h-[55vw] ${index === 1 ? 'bg-white text-black' : index === 4 ? 'bg-[#091e31] text-[#ffe0ae]' : index === 5 ? 'bg-[#c3a46e] text-[#251812]' : 'bg-ink text-white'}`}>
+      </> : <div key={index} className={`relative isolate overflow-hidden rounded-t-lg motion-safe:animate-[slide-in_.8s_ease-out] md:min-h-[55vw] ${index === 1 ? 'bg-white text-black' : index === 4 ? 'text-[#ffe0ae]' : index === 5 ? 'bg-[#c3a46e] text-[#251812]' : 'bg-ink text-white'}`}>
         <Pic id={slide.image} alt={slide.title} className={index === 1 ? 'w-full object-contain md:absolute md:inset-y-0 md:left-0 md:h-full md:w-[50%]' : 'w-full object-cover md:absolute md:inset-0 md:-z-10 md:h-full'} />
         <div className={`flex flex-col gap-4 p-5 md:min-h-[48vw] md:w-[59%] md:gap-[2vw] md:px-[2.2vw] md:pt-[5.4vw] ${index === 1 ? 'md:w-[50%] md:pt-[12vw]' : ''} ${index === 5 ? 'md:w-[34%] md:bg-[#f7dfab]/65' : ''}`}>
           {slide.eyebrow && <p className="flex items-center gap-2 text-[clamp(14px,1.7vw,29px)]">{slide.eyebrowIcon && <Pic id={slide.eyebrowIcon} className="w-7" />}{slide.eyebrow}</p>}
