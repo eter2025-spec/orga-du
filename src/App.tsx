@@ -85,6 +85,7 @@ function Home({ index, choose }: { index: number; choose: (index: number) => voi
                 شاهد العرض التوضيحي
               </button>
             </div>
+          </div>
           <img src="/sales.png" alt="لوحة تحكم أورقا للمحاسبة والأعمال" className="aspect-[662/631] w-full rounded-[clamp(10px,1.15vw,20px)] object-contain" />
         </div>
         <div className="mt-[clamp(10px,2.05vw,36px)]">{dots}</div>
