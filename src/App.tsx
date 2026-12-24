@@ -95,37 +95,36 @@ function Home({ index, choose }: { index: number; choose: (index: number) => voi
             <span className="text-[clamp(12px,1.4vw,24px)] leading-[1.55] text-[#9095a8]">{label}</span>
           </div>)}
         </div>
-      </> : index === 4 ? <div key={index} className="relative isolate min-h-[690px] overflow-hidden rounded-t-lg text-white motion-safe:animate-[slide-in_.8s_ease-out] md:min-h-[55vw]">
+      </> : index === 4 ? <div key={index} className="relative isolate min-h-[780px] overflow-hidden rounded-t-lg text-white motion-safe:animate-[slide-in_.8s_ease-out] md:aspect-[16/9] md:min-h-0">
         <Pic id={slide.image} className="absolute inset-0 -z-10 h-full w-full object-cover" />
-        <div className="relative mx-auto flex min-h-[690px] max-w-[1800px] flex-col gap-5 px-4 py-5 md:min-h-[55vw] md:px-[4vw] md:py-[2vw]">
-          <div className="flex flex-col items-center gap-3">
-            <ul className="flex flex-wrap justify-center gap-2">
-              {slide.features?.map((feature, n) => <li key={feature} className="flex min-h-10 items-center gap-2 rounded-full bg-[#fff9ec]/90 px-4 text-sm font-bold text-[#38240e] shadow-sm">
+        <div className="relative mx-auto min-h-[780px] max-w-[1800px] px-4 py-5 md:min-h-0 md:h-full md:px-[4vw] md:py-[2vw]">
+          <div className="flex flex-col items-start gap-2 md:absolute md:left-[2.5%] md:top-[4%] md:w-[43%]">
+            <ul className="flex flex-wrap justify-start gap-1.5">
+              {slide.features?.map((feature, n) => <li key={feature} className="flex min-h-8 items-center gap-1 rounded-full bg-[#d6c8db]/90 px-2 text-xs font-bold text-[#251a25] shadow-sm md:text-sm">
                 <Pic id={slide.icons[n]} className="h-5 w-5 object-contain" />
                 {feature}
               </li>)}
             </ul>
-            <div className="flex flex-wrap justify-center gap-2">
-              <a href="#login" className="inline-flex min-h-11 items-center justify-center rounded-full bg-[#fff9ec]/95 px-5 text-sm font-bold text-[#38240e] hover:bg-white">اكتشف المنظومة مجانًا</a>
-              <button onClick={() => setDemo(true)} className="inline-flex min-h-11 items-center justify-center rounded-full border border-white/80 bg-[#38240e]/75 px-5 text-sm font-bold text-white backdrop-blur-sm hover:bg-[#38240e]/90">استعرض النظام الحي</button>
-              <a href="#services" className="inline-flex min-h-11 items-center justify-center rounded-full bg-[#fff9ec]/95 px-5 text-sm font-bold text-[#38240e] hover:bg-white">اكتشف المميزات</a>
+            <div className="flex flex-wrap gap-1.5">
+              <a href="#login" className="inline-flex min-h-8 items-center justify-center gap-1 rounded-md bg-[#c9b7ce]/95 px-2 text-xs font-bold text-[#211625] hover:bg-[#ded1e2]">اكتشف المنظومة مجانًا <span aria-hidden="true">⌕</span></a>
+              <button onClick={() => setDemo(true)} className="inline-flex min-h-8 items-center justify-center gap-1 rounded-md bg-[#c9b7ce]/95 px-2 text-xs font-bold text-[#211625] hover:bg-[#ded1e2]">استعرض النظام الحي <span aria-hidden="true">⊕</span></button>
+              <a href="#services" className="inline-flex min-h-8 items-center justify-center gap-1 rounded-md bg-[#c9b7ce]/95 px-2 text-xs font-bold text-[#211625] hover:bg-[#ded1e2]">اكتشف المميزات <span aria-hidden="true">↗</span></a>
             </div>
           </div>
-          <div className="grid flex-1 items-center gap-5 md:grid-cols-2 md:gap-[3vw]" dir="rtl">
-            <div className="flex flex-col items-start gap-3 text-start [text-shadow:0_2px_5px_#251604]">
-              {slide.eyebrow && <p className="flex items-center gap-2 text-sm font-bold md:text-lg">{slide.eyebrowIcon && <Pic id={slide.eyebrowIcon} className="w-7" />}{slide.eyebrow}</p>}
-              <h1 className="max-w-[22ch] text-[clamp(27px,3.2vw,56px)] leading-tight">{slide.title}</h1>
-              <p className="max-w-[48ch] text-[clamp(15px,1.45vw,24px)] leading-snug">{slide.copy}</p>
-              <Pic id="gold-tablet.png" alt="لوحة تحكم نظام الذهب على جهاز لوحي" className="mt-1 w-full max-w-[320px] rounded-xl border border-white/70 object-contain shadow-xl" />
+          <div className="mt-6 flex flex-col gap-5 md:contents">
+            <div className="text-right [text-shadow:0_1px_3px_#f0d59b] md:absolute md:right-[4%] md:top-[17%] md:mt-0 md:w-[34%]" dir="rtl">
+              {slide.eyebrow && <p className="mb-2 flex items-center gap-1.5 text-xs font-bold text-[#241707] md:text-sm">{slide.eyebrowIcon && <Pic id={slide.eyebrowIcon} className="w-5" />}{slide.eyebrow}</p>}
+              <h1 className="max-w-[22ch] text-[clamp(24px,2.4vw,42px)] font-bold leading-tight text-[#160e07]">{slide.title}</h1>
+              <p className="mt-2 max-w-[48ch] text-[clamp(13px,1.15vw,19px)] font-semibold leading-snug text-[#241707]">{slide.copy}</p>
             </div>
-            <ul className="max-w-xl list-disc space-y-3 rounded-2xl border border-white/25 bg-[#1b1209]/45 py-4 pe-6 ps-4 text-sm leading-relaxed shadow-lg backdrop-blur-[2px] marker:text-[#f1c87d] md:p-6 md:text-[clamp(15px,1.25vw,21px)]" dir="rtl">
+            <ul className="max-w-xl list-disc space-y-2 ps-5 text-[clamp(14px,1.4vw,19px)] font-bold leading-snug text-[#150e08] [text-shadow:0_1px_2px_#e9c88b] md:absolute md:left-[4%] md:top-[23%] md:mt-0 md:w-[36%]" dir="rtl">
               <li>توافق تام مع هيئة الزكاة: فواتير إلكترونية معتمدة للمرحلتين الأولى والثانية (الربط والتكامل).</li>
               <li>إدارة دقيقة للأوزان والأعيرة وتكلفة المصنعية لكل قطعة.</li>
               <li>تحديث فوري للأسعار وربط مباشر مع البورصة العالمية.</li>
               <li>العمل دون اتصال مع مزامنة تلقائية لاحقًا.</li>
             </ul>
           </div>
-          <div className="pb-1 md:pb-2">{dots}</div>
+          <div className="mt-6 flex justify-center md:absolute md:bottom-[21%] md:left-1/2 md:mt-0 md:-translate-x-1/2">{dots}</div>
         </div>
       </div> : <div key={index} className={`relative isolate overflow-hidden rounded-t-lg motion-safe:animate-[slide-in_.8s_ease-out] md:min-h-[55vw] ${index === 1 ? 'bg-white text-black' : index === 5 ? 'bg-[#c3a46e] text-[#251812]' : 'bg-ink text-white'}`}>
         <Pic id={slide.image} alt={slide.title} className={index === 1 ? 'w-full object-contain md:absolute md:inset-y-0 md:left-0 md:h-full md:w-[50%]' : 'w-full object-cover md:absolute md:inset-0 md:-z-10 md:h-full'} />
