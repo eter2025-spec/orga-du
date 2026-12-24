@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react'
 
-const asset = (id: string) => `/assets/${id.includes('.') ? id : `${id}.png`}`
+const asset = (id: string) => `/${id.includes('.') ? id : `${id}.png`}`
 const logo = '8df2dac21e001a29'
 const navy = 'inline-flex min-h-11 items-center justify-center gap-2 rounded-[10px] bg-ink px-4 text-white hover:bg-[#203778]'
 const outline = 'inline-flex min-h-11 items-center justify-center gap-2 rounded-[10px] border border-edge px-4 hover:bg-ice'
