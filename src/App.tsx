@@ -81,7 +81,7 @@ function Home({ index, choose }: { index: number; choose: (index: number) => voi
               <button onClick={() => setDemo(true)} className={`${outline}whitespace-nowrap px-2 text-[clamp(14px,1.85vw,32px)] text-[#132469] md:h-[clamp(45px,4.46vw,76px)] md:w-[21.5vw] md:max-w-[370px]`}><span className="grid aspect-square w-[clamp(23px,2.35vw,40px)] place-items-center rounded-full bg-ice"><Pic id="808db648dd934052" className="w-3/4" /></span>شاهد العرض التوضيحي</button>
             </div>
           </div>
-          <img src="/assets/sales.png" alt="لوحة تحكم أورقا للمحاسبة والأعمال" className="aspect-[662/631] w-full rounded-[clamp(10px,1.15vw,20px)] object-contain" />
+          <img src="/public/sales.png" alt="لوحة تحكم أورقا للمحاسبة والأعمال" className="aspect-[662/631] w-full rounded-[clamp(10px,1.15vw,20px)] object-contain" />
         </div>
         <div className="mt-[clamp(10px,2.05vw,36px)]">{dots}</div>
         <div className="mx-auto mt-[clamp(10px,1.2vw,20px)] mb-6 grid w-[94%] grid-cols-3 rounded-[clamp(10px,1.1vw,19px)] border border-edge py-[clamp(6px,.8vw,14px)] md:ms-[8.5%] md:me-auto md:w-[78.7%] md:grid-cols-[1.12fr_.8fr_1.29fr_1.12fr_.8fr_.78fr]">
